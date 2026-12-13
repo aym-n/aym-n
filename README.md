@@ -1,4 +1,4 @@
-<a href="https://github.com/aym-n/">
+<a href="https://aymn.me/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/aym-n/aym-n/blob/main/dark_mode.svg">
     <img alt="README" srcset="https://github.com/aym-n/aym-n/blob/main/light_mode.svg">
