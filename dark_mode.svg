@@ -97,7 +97,7 @@
       <tspan class="key">education</tspan><tspan x="480" class="value">B.Tech, Computer Science &amp; Engineering · NIT Srinagar · 2026</tspan>
       <tspan x="365" dy="30" class="key">building</tspan><tspan x="480" class="value">systems · compilers · hardware</tspan>
       <tspan x="365" dy="30" class="key">languages</tspan><tspan x="480" class="value">Verilog · Go · Rust · C++ · Python</tspan>
-      <tspan x="365" dy="30" class="key">links</tspan><tspan x="480" class="accent">aymn.me · github.com/aym-n</tspan>
+      <tspan x="365" dy="30" class="key">links</tspan><tspan x="480" class="accent">aymn.me · cv.aymn.me · github.com/aym-n</tspan>
     </text>
     <rect x="365" y="323" width="565" height="2" rx="1" fill="url(#rule)"/>
     <g transform="translate(365 356)">
