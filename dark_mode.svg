@@ -101,18 +101,18 @@
     </text>
     <rect x="365" y="323" width="565" height="2" rx="1" fill="url(#rule)"/>
     <g transform="translate(365 356)">
-      <g><text class="stat" id="repo_data">93</text><text id="repo_data_dots" class="hidden"> .... </text><text y="20" class="label">REPOS</text></g>
-      <g transform="translate(105)"><text class="stat" id="contrib_data">103</text><text id="contrib_data_dots" class="hidden"></text><text y="20" class="label">CONTRIBUTED</text></g>
-      <g transform="translate(245)"><text class="stat" id="commit_data">1,211</text><text id="commit_data_dots" class="hidden"> ................. </text><text y="20" class="label">COMMITS</text></g>
+      <g><text class="stat" id="repo_data">94</text><text id="repo_data_dots" class="hidden"> .... </text><text y="20" class="label">REPOS</text></g>
+      <g transform="translate(105)"><text class="stat" id="contrib_data">104</text><text id="contrib_data_dots" class="hidden"></text><text y="20" class="label">CONTRIBUTED</text></g>
+      <g transform="translate(245)"><text class="stat" id="commit_data">1,248</text><text id="commit_data_dots" class="hidden"> ................. </text><text y="20" class="label">COMMITS</text></g>
       <g transform="translate(365)"><text class="stat" id="star_data">18</text><text id="star_data_dots" class="hidden"> ............ </text><text y="20" class="label">STARS</text></g>
       <g transform="translate(470)"><text class="stat" id="follower_data">86</text><text id="follower_data_dots" class="hidden"> ........ </text><text y="20" class="label">FOLLOWERS</text></g>
     </g>
     <rect x="365" y="407" width="565" height="1" fill="#738cff" fill-opacity=".2"/>
     <text x="365" y="438" class="label">LINES OF CODE ON GITHUB</text>
-    <text x="365" y="470" class="stat" id="loc_data">4,325,948</text><text id="loc_data_dots" class="hidden"></text>
+    <text x="365" y="470" class="stat" id="loc_data">4,328,788</text><text id="loc_data_dots" class="hidden"></text>
     <text x="555" y="470" font-size="12">
-      <tspan class="muted">activity </tspan><tspan fill="#70d99a" id="loc_add">4,978,475</tspan><tspan id="loc_add_dots" class="hidden"></tspan><tspan fill="#70d99a">++</tspan>
-      <tspan class="muted">  /  </tspan><tspan fill="#ff7d8e" id="loc_del">652,527</tspan><tspan id="loc_del_dots" class="hidden"></tspan><tspan fill="#ff7d8e">--</tspan>
+      <tspan class="muted">activity </tspan><tspan fill="#70d99a" id="loc_add">4,981,786</tspan><tspan id="loc_add_dots" class="hidden"></tspan><tspan fill="#70d99a">++</tspan>
+      <tspan class="muted">  /  </tspan><tspan fill="#ff7d8e" id="loc_del">652,998</tspan><tspan id="loc_del_dots" class="hidden"></tspan><tspan fill="#ff7d8e">--</tspan>
     </text>
   </g>
 </svg>
